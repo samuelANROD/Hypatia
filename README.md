@@ -1,6 +1,6 @@
 # Hypatia
 
-<img align="right" src="assets/hypatia.jpeg" width="260">
+<img align="right" src="assets/hypatia.jpg" width="260">
 
 **An open-source scientific computing project focused on Mathematics, Physics, and Astrophysics.**
 
