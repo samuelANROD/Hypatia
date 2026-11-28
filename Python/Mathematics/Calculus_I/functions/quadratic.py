@@ -14,9 +14,11 @@ class QuadraticFunction:
     def calculate(self, x):
         return self.a * x **2 + self.b * x + self.c
 
+    # Calculate the discriminant to determine the number of real roots
     def discriminant(self):
         return self.b ** 2 - 4 * self.a * self.c
 
+    # Calculate the real roots using the quadratic formula
     def roots(self):
         delta = self.discriminant()
 
@@ -31,6 +33,7 @@ class QuadraticFunction:
 
             return x1, x2
 
+    # Generate corresponding x and y values for plotting
     def generate_points(self, x_values):
         y_values =[]
 
@@ -39,12 +42,14 @@ class QuadraticFunction:
 
         return x_values, y_values
 
+    # Determine the concavity of the parabola
     def concavity(self):
         if self.a > 0:
             return "concave up"
         else:
             return "concave down"
 
+    # Calculate the vertex coordinates and identify the minimum or maximum point
     def vertex(self):
         delta = self.discriminant()
 
