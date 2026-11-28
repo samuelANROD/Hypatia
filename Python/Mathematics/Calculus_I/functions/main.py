@@ -1,4 +1,5 @@
 from linear import LinearFunction
+from quadratic import QuadraticFunction
 
 a = float(input("Enter coefficient a: "))
 b = float(input("Enter coefficient b: "))
@@ -29,3 +30,36 @@ print("Behavior: ", function.behavior())
 print("X intercept: ", function.x_intercept())
 print("Y intercept: ", function.y_intercept())
 
+print("\n")
+
+# Getting quadratic function coefficients
+a2 = float(input("Enter coefficient a: "))
+b2 = float(input("Enter coefficient b: "))
+c = float(input("Enter coefficient c: "))
+
+# Creating the quadratic function
+function_02 = QuadraticFunction(a2, b2, c)
+
+# Generating points
+x, y = function_02.generate_points(x_values)
+
+print("\n--- Quadratic Function Results ---")
+
+# Domain
+print("X values:", x)
+
+# Image
+print("Y values:", y)
+
+# Discriminant and roots
+print("Discriminant:", function_02.discriminant())
+print("Roots:", function_02.roots())
+
+# Concavity
+print("Concavity:", function_02.concavity())
+
+# Vertex
+print("Vertex:", function_02.vertex())
+
+# Y-axis intercept
+print("Y intercept:", function_02.y_intercept())

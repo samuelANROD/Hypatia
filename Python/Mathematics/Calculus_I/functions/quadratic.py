@@ -42,14 +42,15 @@ class QuadraticFunction:
 
         return x_values, y_values
 
-    # Determine the concavity of the parabola
+    def y_intercept(self):
+        return (0, self.c)
+
     def concavity(self):
         if self.a > 0:
             return "concave up"
         else:
             return "concave down"
 
-    # Calculate the vertex coordinates and identify the minimum or maximum point
     def vertex(self):
         delta = self.discriminant()
 
