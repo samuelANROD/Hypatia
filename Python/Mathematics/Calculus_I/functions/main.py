@@ -1,0 +1,31 @@
+from linear import LinearFunction
+
+a = float(input("Enter coefficient a: "))
+b = float(input("Enter coefficient b: "))
+
+function = LinearFunction(a, b)
+
+quantity = int(input("how many x values do you want to enter?: "))
+
+x_values = []
+
+for i in range(quantity):
+    x = float(input(f"enter x value {i + 1}: "))
+    x_values.append(x)
+
+x, y = function.generate_points(x_values)
+
+print("\n--- Linear Functions Result ---")
+
+#domain
+print("X values: ", x)
+#image
+print("Y values: ", y)
+
+#\ or /
+print("Behavior: ", function.behavior())
+
+#axis y and axis x
+print("X intercept: ", function.x_intercept())
+print("Y intercept: ", function.y_intercept())
+
