@@ -1,6 +1,6 @@
 from linear import LinearFunction
 from quadratic import QuadraticFunction
-from exponential import ExponencialFunction
+from exponential import ExponentialFunction
 
 a = float(input("Enter coefficient a: "))
 b = float(input("Enter coefficient b: "))
@@ -31,7 +31,9 @@ print("Behavior: ", function.behavior())
 print("X intercept: ", function.x_intercept())
 print("Y intercept: ", function.y_intercept())
 
+#------------------------------------------------
 print("\n")
+#------------------------------------------------
 
 # Getting quadratic function coefficients
 a2 = float(input("Enter coefficient a: "))
@@ -64,3 +66,33 @@ print("Vertex:", function_02.vertex())
 
 # Y-axis intercept
 print("Y intercept:", function_02.y_intercept())
+
+#------------------------------------------------
+print("\n")
+#------------------------------------------------
+
+# Getting exponential function base
+base = float(input("Enter the base: "))
+
+# Creating the exponential function
+function_03 = ExponentialFunction(base)
+
+# Generating points
+x, y = function_03.generate_points(x_values)
+
+print("\n--- Exponential Function Results ---")
+
+# Domain
+print("X values:", x)
+
+# Image
+print("Y values:", y)
+
+# Behavior
+print("Behavior:", function_03.behavior())
+
+# Y-axis intercept
+print("Y intercept:", function_03.y_intercept())
+
+# Horizontal asymptote
+print("Horizontal asymptote:", function_03.horizontal_asymptote())

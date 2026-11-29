@@ -1,4 +1,4 @@
-class ExponencialFunction:
+class ExponentialFunction:
     def __init__(self, base):
         if base <= 0:
             raise ValueError("the base must be greater than zero")
