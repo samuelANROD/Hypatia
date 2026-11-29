@@ -1,6 +1,7 @@
 from linear import LinearFunction
 from quadratic import QuadraticFunction
 from exponential import ExponentialFunction
+from funcLog import LogarithmicFunction
 
 a = float(input("Enter coefficient a: "))
 b = float(input("Enter coefficient b: "))
@@ -96,3 +97,20 @@ print("Y intercept:", function_03.y_intercept())
 
 # Horizontal asymptote
 print("Horizontal asymptote:", function_03.horizontal_asymptote())
+
+#------------------------------------------------
+print("\n")
+#------------------------------------------------
+
+# Creating the logarithmic function
+function_04 = LogarithmicFunction(base)
+
+# Generating points
+x, y = function_04.generate_points(x_values)
+
+print("\n--- Logarithmic Function Results ---")
+print("X values:", x)
+print("Y values:", y)
+print("Behavior:", function_04.behavior())
+print("X intercept:", function_04.x_intercept())
+print("Vertical asymptote:", function_04.vertical_asymptote())
