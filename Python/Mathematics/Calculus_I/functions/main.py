@@ -1,5 +1,6 @@
 from linear import LinearFunction
 from quadratic import QuadraticFunction
+from exponential import ExponencialFunction
 
 a = float(input("Enter coefficient a: "))
 b = float(input("Enter coefficient b: "))
