@@ -93,7 +93,27 @@ def main():
             print("Horizontal asymptote:", function_03.horizontal_asymptote())
 
         case 4:
-            pass
+            # Getting exponential function base
+            base = float(input("Enter the base: "))
+
+            function_04 = LogarithmicFunction(base)
+
+            quantity = int(input("How many x values do you want to enter?: "))
+            x_values = []
+
+            for i in range(quantity):
+                x = float(input(f"Enter x value {i + 1}: "))
+                x_values.append(x)
+
+            # Generating points
+            x, y = function_04.generate_points(x_values)
+
+            print("\n--- Logarithmic Function Results ---")
+            print("X values:", x)
+            print("Y values:", y)
+            print("Behavior:", function_04.behavior())
+            print("X intercept:", function_04.x_intercept())
+            print("Vertical asymptote:", function_04.vertical_asymptote())
 
         case 5:
             print("\n=== TRIGONOMETRIC FUNCTIONS ===")
