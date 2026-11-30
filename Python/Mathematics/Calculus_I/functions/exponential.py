@@ -28,4 +28,7 @@ class ExponentialFunction:
         return (0, 1)
 
     def horizontal_asymptote(self):
+        if self.base == 1:
+            return None
+
         return 0

@@ -1,8 +1,10 @@
+
 from functions.linear import LinearFunction
 from functions.quadratic import QuadraticFunction
 from functions.exponential import ExponentialFunction
 from functions.funcLog import LogarithmicFunction
 from functions.trigonometric.sine import SineFunction
+
 
 def main():
     print("========== FUNCTIONS ==========")
@@ -22,29 +24,22 @@ def main():
 
             function = LinearFunction(a, b)
 
-            quantity = int(input("how many x values do you want to enter?: "))
-
+            quantity = int(input("How many x values do you want to enter?: "))
             x_values = []
 
             for i in range(quantity):
-                x = float(input(f"enter x value {i + 1}: "))
+                x = float(input(f"Enter x value {i + 1}: "))
                 x_values.append(x)
 
             x, y = function.generate_points(x_values)
 
             print("\n--- Linear Functions Result ---")
+            print("X values:", x)
+            print("Y values:", y)
+            print("Behavior:", function.behavior())
+            print("X intercept:", function.x_intercept())
+            print("Y intercept:", function.y_intercept())
 
-            # domain
-            print("X values: ", x)
-            # image
-            print("Y values: ", y)
-
-            # \ or /
-            print("Behavior: ", function.behavior())
-
-            # axis y and axis x
-            print("X intercept: ", function.x_intercept())
-            print("Y intercept: ", function.y_intercept())
         case 2:
             # Getting quadratic function coefficients
             a2 = float(input("Enter coefficient a: "))
@@ -54,33 +49,48 @@ def main():
             # Creating the quadratic function
             function_02 = QuadraticFunction(a2, b2, c)
 
+            quantity = int(input("How many x values do you want to enter?: "))
             x_values = []
+
+            for i in range(quantity):
+                x = float(input(f"Enter x value {i + 1}: "))
+                x_values.append(x)
 
             # Generating points
             x, y = function_02.generate_points(x_values)
 
             print("\n--- Quadratic Function Results ---")
-
-            # Domain
             print("X values:", x)
-
-            # Image
             print("Y values:", y)
-
-            # Discriminant and roots
             print("Discriminant:", function_02.discriminant())
             print("Roots:", function_02.roots())
-
-            # Concavity
             print("Concavity:", function_02.concavity())
-
-            # Vertex
             print("Vertex:", function_02.vertex())
-
-            # Y-axis intercept
             print("Y intercept:", function_02.y_intercept())
+
         case 3:
-            pass
+            # Getting exponential function base
+            base = float(input("Enter the base: "))
+
+            # Creating the exponential function
+            function_03 = ExponentialFunction(base)
+
+            quantity = int(input("How many x values do you want to enter?: "))
+            x_values = []
+
+            for i in range(quantity):
+                x = float(input(f"Enter x value {i + 1}: "))
+                x_values.append(x)
+
+            # Generating points
+            x, y = function_03.generate_points(x_values)
+
+            print("\n--- Exponential Function Results ---")
+            print("X values:", x)
+            print("Y values:", y)
+            print("Behavior:", function_03.behavior())
+            print("Y intercept:", function_03.y_intercept())
+            print("Horizontal asymptote:", function_03.horizontal_asymptote())
 
         case 4:
             pass
