@@ -183,12 +183,52 @@ def main():
                     print("Maximum:", function_02.maximum())
                     print("Minimum:", function_02.minimum())
                     print("Zeros:", function_02.zeros())
+
                 case 3:
-                    pass
+                    A = float(input("Enter A: "))
+                    B = float(input("Enter B: "))
+                    C = float(input("Enter C: "))
+                    D = float(input("Enter D: "))
+
+                    function_03 = TangentFunction(A, B, C, D)
+
+                    quantity = int(input("How many x values?: "))
+                    x_values = []
+
+                    for i in range(quantity):
+                        x = float(input(f"Enter x value {i + 1}: "))
+                        x_values.append(x)
+
+                    x, y = function_03.generate_points(x_values)
+
+                    print("X values:", x)
+                    print("Y values:", y)
+                    print("Period:", function_03.period())
+                    print("Zeros:", function_03.zeros())
+                    print("Vertical asymptote:", function_03.vertical_asymptote())
 
                 case 4:
-                    pass
+                    A = float(input("Enter A: "))
+                    B = float(input("Enter B: "))
+                    C = float(input("Enter C: "))
+                    D = float(input("Enter D: "))
 
+                    function_04 = CosecantFunction(A, B, C, D)
+
+                    quantity = int(input("How many x values?: "))
+                    x_values = []
+
+                    for i in range(quantity):
+                        x = float(input(f"Enter x value {i + 1}: "))
+                        x_values.append(x)
+
+                    x, y = function_04.generate_points(x_values)
+
+                    print("X values:", x)
+                    print("Y values:", y)
+                    print("Period:", function_04.period())
+                    print("Zeros:", function_04.zeros())
+                    print("Vertical asymptote:", function_04.vertical_asymptote())
                 case 5:
                     pass
 
