@@ -17,7 +17,7 @@ def main():
     print("3 - Exponential Function")
     print("4 - Logarithmic Function")
     print("5 - Trigonometric Functions")
-    print("0 - Exit")
+    print("0 - END")
 
     option = int(input("\nChoose an option: "))
 
@@ -97,7 +97,6 @@ def main():
             print("Horizontal asymptote:", function_03.horizontal_asymptote())
 
         case 4:
-            # Getting exponential function base
             base = float(input("Enter the base: "))
 
             function_04 = LogarithmicFunction(base)
@@ -127,25 +126,62 @@ def main():
             print("4 - Cosecant")
             print("5 - Secant")
             print("6 - Cotangent")
-            print("0 - Back to main menu")
+            print("0 - END")
 
             trig_option = int(input("\nChoose a function: "))
 
             match trig_option:
                 case 1:
-                    A = float(input("Enter A: "))
-                    B = float(input("Enter B: "))
-                    C = float(input("Enter C: "))
-                    D = float(input("Enter D: "))
+                    while True:
+                        try:
+                            A = float(input("Enter A: "))
+                            break
+                        except ValueError:
+                            print("Please enter a valid number.")
+
+                    while True:
+                        try:
+                            B = float(input("Enter B: "))
+                            break
+                        except ValueError:
+                            print("Please enter a valid number.")
+
+                    while True:
+                        try:
+                            C = float(input("Enter C: "))
+                            break
+                        except ValueError:
+                            print("Please enter a valid number.")
+
+                    while True:
+                        try:
+                            D = float(input("Enter D: "))
+                            break
+                        except ValueError:
+                            print("Please enter a valid number.")
 
                     function_01 = SineFunction(A, B, C, D)
 
-                    quantity = int(input("How many x values?: "))
+                    while True:
+                        try:
+                            quantity = int(input("How many X values? "))
+                            if quantity <= 0:
+                                print("Please enter a number greater than zero.")
+                                continue
+                            break
+                        except ValueError:
+                            print("Please enter a valid integer.")
+
                     x_values = []
 
                     for i in range(quantity):
-                        x = float(input(f"Enter x value {i + 1}: "))
-                        x_values.append(x)
+                        while True:
+                            try:
+                                x = float(input(f"Enter X value {i + 1}: "))
+                                x_values.append(x)
+                                break
+                            except ValueError:
+                                print("Please enter a valid number.")
 
                     x, y = function_01.generate_points(x_values)
 
@@ -158,19 +194,56 @@ def main():
                     print("Zeros:", function_01.zeros())
 
                 case 2:
-                    A = float(input("Enter A: "))
-                    B = float(input("Enter B: "))
-                    C = float(input("Enter C: "))
-                    D = float(input("Enter D: "))
+                    while True:
+                        try:
+                            A = float(input("Enter A: "))
+                            break
+                        except ValueError:
+                            print("Please enter a valid number.")
+
+                    while True:
+                        try:
+                            B = float(input("Enter B: "))
+                            break
+                        except ValueError:
+                            print("Please enter a valid number.")
+
+                    while True:
+                        try:
+                            C = float(input("Enter C: "))
+                            break
+                        except ValueError:
+                            print("Please enter a valid number.")
+
+                    while True:
+                        try:
+                            D = float(input("Enter D: "))
+                            break
+                        except ValueError:
+                            print("Please enter a valid number.")
 
                     function_02 = CosineFunction(A, B, C, D)
 
-                    quantity = int(input("How many x values?: "))
+                    while True:
+                        try:
+                            quantity = int(input("How many X values? "))
+                            if quantity <= 0:
+                                print("Please enter a number greater than zero.")
+                                continue
+                            break
+                        except ValueError:
+                            print("Please enter a valid integer.")
+
                     x_values = []
 
                     for i in range(quantity):
-                        x = float(input(f"Enter x value {i + 1}"))
-                        x_values.append(x)
+                        while True:
+                            try:
+                                x = float(input(f"Enter X value {i + 1}: "))
+                                x_values.append(x)
+                                break
+                            except ValueError:
+                                print("Please enter a valid number.")
 
                     x, y = function_02.generate_points(x_values)
 
@@ -183,19 +256,56 @@ def main():
                     print("Zeros:", function_02.zeros())
 
                 case 3:
-                    A = float(input("Enter A: "))
-                    B = float(input("Enter B: "))
-                    C = float(input("Enter C: "))
-                    D = float(input("Enter D: "))
+                    while True:
+                        try:
+                            A = float(input("Enter A: "))
+                            break
+                        except ValueError:
+                            print("Please enter a valid number.")
+
+                    while True:
+                        try:
+                            B = float(input("Enter B: "))
+                            break
+                        except ValueError:
+                            print("Please enter a valid number.")
+
+                    while True:
+                        try:
+                            C = float(input("Enter C: "))
+                            break
+                        except ValueError:
+                            print("Please enter a valid number.")
+
+                    while True:
+                        try:
+                            D = float(input("Enter D: "))
+                            break
+                        except ValueError:
+                            print("Please enter a valid number.")
 
                     function_03 = TangentFunction(A, B, C, D)
 
-                    quantity = int(input("How many x values?: "))
+                    while True:
+                        try:
+                            quantity = int(input("How many X values? "))
+                            if quantity <= 0:
+                                print("Please enter a number greater than zero.")
+                                continue
+                            break
+                        except ValueError:
+                            print("Please enter a valid integer.")
+
                     x_values = []
 
                     for i in range(quantity):
-                        x = float(input(f"Enter x value {i + 1}: "))
-                        x_values.append(x)
+                        while True:
+                            try:
+                                x = float(input(f"Enter X value {i + 1}: "))
+                                x_values.append(x)
+                                break
+                            except ValueError:
+                                print("Please enter a valid number.")
 
                     x, y = function_03.generate_points(x_values)
 
@@ -206,19 +316,56 @@ def main():
                     print("Vertical asymptote:", function_03.vertical_asymptote())
 
                 case 4:
-                    A = float(input("Enter A: "))
-                    B = float(input("Enter B: "))
-                    C = float(input("Enter C: "))
-                    D = float(input("Enter D: "))
+                    while True:
+                        try:
+                            A = float(input("Enter A: "))
+                            break
+                        except ValueError:
+                            print("Please enter a valid number.")
+
+                    while True:
+                        try:
+                            B = float(input("Enter B: "))
+                            break
+                        except ValueError:
+                            print("Please enter a valid number.")
+
+                    while True:
+                        try:
+                            C = float(input("Enter C: "))
+                            break
+                        except ValueError:
+                            print("Please enter a valid number.")
+
+                    while True:
+                        try:
+                            D = float(input("Enter D: "))
+                            break
+                        except ValueError:
+                            print("Please enter a valid number.")
 
                     function_04 = CosecantFunction(A, B, C, D)
 
-                    quantity = int(input("How many x values?: "))
+                    while True:
+                        try:
+                            quantity = int(input("How many X values? "))
+                            if quantity <= 0:
+                                print("Please enter a number greater than zero.")
+                                continue
+                            break
+                        except ValueError:
+                            print("Please enter a valid integer.")
+
                     x_values = []
 
                     for i in range(quantity):
-                        x = float(input(f"Enter x value {i + 1}: "))
-                        x_values.append(x)
+                        while True:
+                            try:
+                                x = float(input(f"Enter X value {i + 1}: "))
+                                x_values.append(x)
+                                break
+                            except ValueError:
+                                print("Please enter a valid number.")
 
                     x, y = function_04.generate_points(x_values)
 
@@ -228,19 +375,56 @@ def main():
                     print("Zeros:", function_04.zeros())
                     print("Vertical asymptote:", function_04.vertical_asymptote())
                 case 5:
-                    A = float(input("Enter A: "))
-                    B = float(input("Enter B: "))
-                    C = float(input("Enter C: "))
-                    D = float(input("Enter D: "))
+                    while True:
+                        try:
+                            A = float(input("Enter A: "))
+                            break
+                        except ValueError:
+                            print("Please enter a valid number.")
+
+                    while True:
+                        try:
+                            B = float(input("Enter B: "))
+                            break
+                        except ValueError:
+                            print("Please enter a valid number.")
+
+                    while True:
+                        try:
+                            C = float(input("Enter C: "))
+                            break
+                        except ValueError:
+                            print("Please enter a valid number.")
+
+                    while True:
+                        try:
+                            D = float(input("Enter D: "))
+                            break
+                        except ValueError:
+                            print("Please enter a valid number.")
 
                     function_05 = SecantFunction(A, B, C, D)
 
-                    quantity = int(input("How many x values?: "))
+                    while True:
+                        try:
+                            quantity = int(input("How many X values? "))
+                            if quantity <= 0:
+                                print("Please enter a number greater than zero.")
+                                continue
+                            break
+                        except ValueError:
+                            print("Please enter a valid integer.")
+
                     x_values = []
 
                     for i in range(quantity):
-                        x = float(input(f"Enter x value {i + 1}: "))
-                        x_values.append(x)
+                        while True:
+                            try:
+                                x = float(input(f"Enter X value {i + 1}: "))
+                                x_values.append(x)
+                                break
+                            except ValueError:
+                                print("Please enter a valid number.")
 
                     x, y = function_05.generate_points(x_values)
 
@@ -251,19 +435,61 @@ def main():
                     print("Vertical asymptote:", function_05.vertical_asymptote())
 
                 case 6:
-                    A = float(input("Enter A: "))
-                    B = float(input("Enter B: "))
-                    C = float(input("Enter C: "))
-                    D = float(input("Enter D: "))
+                    while True:
+                        try:
+                            A = float(input("Enter A: "))
+                            break
+                        except ValueError:
+                            print("Please enter a valid number.")
+
+                    while True:
+                        try:
+                            B = float(input("Enter B: "))
+                            break
+                        except ValueError:
+                            print("Please enter a valid number.")
+
+                    while True:
+                        try:
+                            C = float(input("Enter C: "))
+                            break
+                        except ValueError:
+                            print("Please enter a valid number.")
+
+                    while True:
+                        try:
+                            D = float(input("Enter D: "))
+                            break
+                        except ValueError:
+                            print("Please enter a valid number.")
+
+                    try:
+                        D = float(input("Enter D: "))
+                    except ValueError:
+                        print("Please enter a valid number.")
 
                     function_06 = CotangentFunction(A, B, C, D)
 
-                    quantity = int(input("How many x values?: "))
+                    while True:
+                        try:
+                            quantity = int(input("How many X values? "))
+                            if quantity <= 0:
+                                print("Please enter a number greater than zero.")
+                                continue
+                            break
+                        except ValueError:
+                            print("Please enter a valid integer.")
+
                     x_values = []
 
                     for i in range(quantity):
-                        x = float(input(f"Enter x value {i + 1}: "))
-                        x_values.append(x)
+                        while True:
+                            try:
+                                x = float(input(f"Enter X value {i + 1}: "))
+                                x_values.append(x)
+                                break
+                            except ValueError:
+                                print("Please enter a valid number.")
 
                     x, y = function_06.generate_points(x_values)
 
