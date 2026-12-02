@@ -1,5 +1,3 @@
-from more_itertools.recipes import quantify
-
 from functions.linear import LinearFunction
 from functions.quadratic import QuadraticFunction
 from functions.exponential import ExponentialFunction
@@ -230,10 +228,50 @@ def main():
                     print("Zeros:", function_04.zeros())
                     print("Vertical asymptote:", function_04.vertical_asymptote())
                 case 5:
-                    pass
+                    A = float(input("Enter A: "))
+                    B = float(input("Enter B: "))
+                    C = float(input("Enter C: "))
+                    D = float(input("Enter D: "))
+
+                    function_05 = SecantFunction(A, B, C, D)
+
+                    quantity = int(input("How many x values?: "))
+                    x_values = []
+
+                    for i in range(quantity):
+                        x = float(input(f"Enter x value {i + 1}: "))
+                        x_values.append(x)
+
+                    x, y = function_05.generate_points(x_values)
+
+                    print("X values:", x)
+                    print("Y values:", y)
+                    print("Period:", function_05.period())
+                    print("Zeros:", function_05.zeros())
+                    print("Vertical asymptote:", function_05.vertical_asymptote())
 
                 case 6:
-                    pass
+                    A = float(input("Enter A: "))
+                    B = float(input("Enter B: "))
+                    C = float(input("Enter C: "))
+                    D = float(input("Enter D: "))
+
+                    function_06 = CotangentFunction(A, B, C, D)
+
+                    quantity = int(input("How many x values?: "))
+                    x_values = []
+
+                    for i in range(quantity):
+                        x = float(input(f"Enter x value {i + 1}: "))
+                        x_values.append(x)
+
+                    x, y = function_06.generate_points(x_values)
+
+                    print("X values:", x)
+                    print("Y values:", y)
+                    print("Period:", function_06.period())
+                    print("Zeros:", function_06.zeros())
+                    print("Vertical asymptote:", function_06.vertical_asymptote())
 
                 case 0:
                     pass
