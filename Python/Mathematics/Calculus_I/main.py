@@ -4,6 +4,11 @@ from functions.quadratic import QuadraticFunction
 from functions.exponential import ExponentialFunction
 from functions.funcLog import LogarithmicFunction
 from functions.trigonometric.sine import SineFunction
+from functions.trigonometric.cosine import CosineFunction
+from functions.trigonometric.tangent import TangentFunction
+from functions.trigonometric.cosecant import CosecantFunction
+from functions.trigonometric.secant import SecantFunction
+from functions.trigonometric.cotangent import CotangentFunction
 
 
 def main():
