@@ -1,3 +1,4 @@
+from more_itertools.recipes import quantify
 
 from functions.linear import LinearFunction
 from functions.quadratic import QuadraticFunction
@@ -134,11 +135,54 @@ def main():
 
             match trig_option:
                 case 1:
-                    pass
+                    A = float(input("Enter A: "))
+                    B = float(input("Enter B: "))
+                    C = float(input("Enter C: "))
+                    D = float(input("Enter D: "))
+
+                    function_01 = SineFunction(A, B, C, D)
+
+                    quantity = int(input("How many x values?: "))
+                    x_values = []
+
+                    for i in range(quantity):
+                        x = float(input(f"Enter x value {i + 1}: "))
+                        x_values.append(x)
+
+                    x, y = function_01.generate_points(x_values)
+
+                    print("X values:", x)
+                    print("Y values:", y)
+                    print("Amplitude:", function_01.amplitude())
+                    print("Period:", function_01.period())
+                    print("Maximum:", function_01.maximum())
+                    print("Minimum:", function_01.minimum())
+                    print("Zeros:", function_01.zeros())
 
                 case 2:
-                    pass
+                    A = float(input("Enter A: "))
+                    B = float(input("Enter B: "))
+                    C = float(input("Enter C: "))
+                    D = float(input("Enter D: "))
 
+                    function_02 = CosineFunction(A, B, C, D)
+
+                    quantity = int(input("How many x values?: "))
+                    x_values = []
+
+                    for i in range(quantity):
+                        x = float(input(f"Enter x value {i + 1}"))
+                        x_values.append(x)
+
+                    x, y = function_02.generate_points(x_values)
+
+                    print("X values:", x)
+                    print("Y values:", y)
+                    print("Amplitude:", function_02.amplitude())
+                    print("Period:", function_02.period())
+                    print("Maximum:", function_02.maximum())
+                    print("Minimum:", function_02.minimum())
+                    print("Zeros:", function_02.zeros())
                 case 3:
                     pass
 
