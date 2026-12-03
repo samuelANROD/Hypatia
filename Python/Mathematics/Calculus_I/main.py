@@ -23,17 +23,46 @@ def main():
 
     match option:
         case 1:
-            a = float(input("Enter coefficient a: "))
-            b = float(input("Enter coefficient b: "))
+            while True:
+                try:
+                    a = float(input("Enter coefficient a: "))
+                    if a == 0:
+                        print("Coefficient a cannot be zero.")
+
+                        continue
+                    break
+                except ValueError:
+                    print("Please enter a valid number.")
+
+            while True:
+                try:
+                    b = float(input("Enter coefficient b: "))
+                    break
+                except ValueError:
+                    print("Please enter a valid number.")
 
             function = LinearFunction(a, b)
 
-            quantity = int(input("How many x values do you want to enter?: "))
+            while True:
+                try:
+                    quantity = int(input("How many x values do you want to enter?: "))
+                    if quantity <= 0:
+                        print("Please enter a number greater than zero.")
+                        continue
+                    break
+                except ValueError:
+                    print("Please enter a valid integer.")
+
             x_values = []
 
             for i in range(quantity):
-                x = float(input(f"Enter x value {i + 1}: "))
-                x_values.append(x)
+                while True:
+                    try:
+                        x = float(input(f"Enter x value {i + 1}: "))
+                        x_values.append(x)
+                        break
+                    except ValueError:
+                        print("Please enter a valid number.")
 
             x, y = function.generate_points(x_values)
 
