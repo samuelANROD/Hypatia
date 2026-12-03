@@ -19,12 +19,19 @@ class CosecantFunction:
         return (self.A * (1 / sin(angle))) + self.D
 
     def generate_points(self, x_values):
+        valid_x = []
         y_values = []
 
         for x in x_values:
-            y_values.append(self.calculate(x))
+            try:
+                y = self.calculate(x)
+                valid_x.append(x)
+                y_values.append(y)
 
-        return x_values, y_values
+            except ValueError:
+                continue
+
+        return valid_x, y_values
 
     def period(self):
         return 2 * pi / abs(self.B)
