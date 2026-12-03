@@ -1,4 +1,4 @@
-from math import pi ,tan, atan
+from math import pi ,tan, atan, cos
 
 class TangentFunction:
     def __init__(self, A, B, C, D):
@@ -11,7 +11,12 @@ class TangentFunction:
         self.D = D
 
     def calculate(self, x):
-        return self.A * tan(self.B * x + self.C) + self.D
+        angle = self.B * x + self.C
+
+        if cos(angle) == 0:
+            raise ValueError("Tangent is undefined for this value.")
+
+        return self.A * tan(angle) + self.D
 
     def generate_points(self, x_values):
         y_values = []
