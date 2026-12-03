@@ -12,7 +12,11 @@ class CotangentFunction:
 
     def calculate(self, x):
         angle = self.B * x + self.C
-        return self.A * (cos(angle) / sin(angle)) + self.D
+
+        if abs(sin(angle)) < 1e-10:
+            raise ValueError("cotangent is undefined for this value.")
+
+        return (self.A * (cos(angle) / sin(angle))) + self.D
 
     def generate_points(self, x_values):
         y_values = []
