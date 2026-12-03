@@ -11,7 +11,12 @@ class SecantFunction:
         self.D = D
 
     def calculate(self, x):
-        return self.A * (1 / cos(self.B * x + self.C)) + self.D
+        angle = self.B * x + self.C
+
+        if abs(cos(angle)) < 1e-10:
+            raise ValueError("secant is undefined for this value.")
+
+        return (self.A * (1 / cos(angle))) + self.D
 
     def generate_points(self, x_values):
         y_values = []
