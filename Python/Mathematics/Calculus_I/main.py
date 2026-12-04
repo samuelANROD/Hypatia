@@ -184,16 +184,40 @@ def main():
             print("Horizontal asymptote:", function_03.horizontal_asymptote())
 
         case 4:
-            base = float(input("Enter the base: "))
+            while True:
+                try:
+                    base = float(input("Enter coefficient: "))
+                    if base <= 0 or base == 1:
+                        print("The coefficient cannot be less than zero and equals one.")
+                        continue
+                    break
+                except ValueError:
+
+                    print("Please enter a valid number.")
 
             function_04 = LogarithmicFunction(base)
 
-            quantity = int(input("How many x values do you want to enter?: "))
+            while True:
+                try:
+                    quantity = int(input("How many x values do you want to enter?: "))
+                    if quantity <= 0:
+                        print("Please enter a number greater than zero.")
+                        continue
+                    break
+                except ValueError:
+                    print("Please enter a valid integer.")
+
             x_values = []
 
             for i in range(quantity):
-                x = float(input(f"Enter x value {i + 1}: "))
-                x_values.append(x)
+                while True:
+                    try:
+                        x = float(input(f"Enter x value {i + 1}: "))
+                        if x > 0:
+                            x_values.append(x)
+                            break
+                    except ValueError:
+                        print("Please enter a valid number.")
 
             # Generating points
             x, y = function_04.generate_points(x_values)
