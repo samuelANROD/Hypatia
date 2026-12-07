@@ -10,7 +10,7 @@ The project aims to develop practical tools and computational solutions while de
 
 ## Areas of Development
 
-- **Mathematics:** Mathematical functions, Calculus, limits, derivatives, and integrals.
+- **Mathematics:** Mathematical functions, Calculus, limits, derivatives, integrals and Scientific visualization.
 - **Physics:** Mathematical models, numerical methods, and physical simulations.
 - **Astronomy:** Orbital mechanics and astronomical calculations.
 - **Astrophysics:** Stellar physics, black holes, and cosmology.
