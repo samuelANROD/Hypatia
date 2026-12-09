@@ -8,7 +8,7 @@ from functions.trigonometric.tangent import TangentFunction
 from functions.trigonometric.cosecant import CosecantFunction
 from functions.trigonometric.secant import SecantFunction
 from functions.trigonometric.cotangent import CotangentFunction
-from visualization.plots import plot_linear
+from vizualization.plost import plot_linear
 
 def main():
     print("========== FUNCTIONS ==========")
