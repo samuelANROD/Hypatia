@@ -8,7 +8,7 @@ from functions.trigonometric.tangent import TangentFunction
 from functions.trigonometric.cosecant import CosecantFunction
 from functions.trigonometric.secant import SecantFunction
 from functions.trigonometric.cotangent import CotangentFunction
-from vizualization.plost import plot_linear
+from vizualization.plost import plot_linear_intercepts
 
 def main():
     print("========== FUNCTIONS ==========")
@@ -65,6 +65,11 @@ def main():
                         print("Please enter a valid number.")
 
             x, y = function.generate_points(x_values)
+
+            x_intercept = function.x_intercept()
+            y_intercept = function.y_intercept()
+
+            plot_linear_intercepts(x, y, x_intercept, y_intercept)
 
             print("\n--- Linear Functions Result ---")
             print("X values:", x)
