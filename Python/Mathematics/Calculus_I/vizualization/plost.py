@@ -1,6 +1,7 @@
 import matplotlib
 matplotlib.use("QtAgg")
 import matplotlib.pyplot as plt
+import numpy as np
 
 def plot_linear_intercepts(x, y, x_intercept, y_intercept):
     fig, (ax1, ax2) = plt.subplots(1, 2)
@@ -21,4 +22,35 @@ def plot_linear_intercepts(x, y, x_intercept, y_intercept):
     ax2.set_ylabel("f(x)")
     ax2.grid(True)
 
+    plt.show()
+
+
+def plot_quadratic(a, b, c, x, y, roots, y_intercept, vertex):
+    fig, (ax1, ax2) = plt.subplots(1, 2)
+
+    ax1.plot(x, y)
+    ax1.set_title("Quadratic Function")
+    ax1.set_xlabel("x")
+    ax1.set_ylabel("f(x)")
+    ax1.grid(True)
+
+    vertex_type, vertex_point = vertex
+
+    x_curve = np.linspace(vertex_point[0] - 10, vertex_point[0] + 10, 200)
+    y_curve = a * x_curve**2 + b * x_curve + c
+
+    ax2.plot(x_curve, y_curve)
+    ax2.set_title("Quadratic - Important Points")
+    ax2.set_xlabel("x")
+    ax2.set_ylabel("f(x)")
+    ax2.grid(True)
+
+    if roots is not None:
+        for root in roots:
+            ax2.scatter(root, 0)
+
+    ax2.scatter(*y_intercept)
+    ax2.scatter(*vertex_point)
+
+    plt.tight_layout()
     plt.show()

@@ -8,7 +8,10 @@ from functions.trigonometric.tangent import TangentFunction
 from functions.trigonometric.cosecant import CosecantFunction
 from functions.trigonometric.secant import SecantFunction
 from functions.trigonometric.cotangent import CotangentFunction
+#matplotlib linear
 from vizualization.plost import plot_linear_intercepts
+#matplotlib quadratic
+from vizualization.plost import plot_quadratic
 
 def main():
     print("========== FUNCTIONS ==========")
@@ -131,6 +134,12 @@ def main():
 
             # Generating points
             x, y = function_02.generate_points(x_values)
+
+            roots = function_02.roots()
+            y_intercept = function_02.y_intercept()
+            vertex = function_02.vertex()
+
+            plot_quadratic(a2, b2, c, x, y, roots, y_intercept, vertex)
 
             print("\n--- Quadratic Function Results ---")
             print("X values:", x)
