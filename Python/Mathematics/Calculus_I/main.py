@@ -9,7 +9,6 @@ from functions.trigonometric.cosecant import CosecantFunction
 from functions.trigonometric.secant import SecantFunction
 from functions.trigonometric.cotangent import CotangentFunction
 
-
 def main():
     print("========== FUNCTIONS ==========")
     print("1 - Linear Function")
