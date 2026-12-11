@@ -34,6 +34,8 @@ Hypatia/
 │
 ├── Cpp/
 │
+│── Julia/
+│
 ├── docs/
 ├── README.md
 ├── LICENSE
