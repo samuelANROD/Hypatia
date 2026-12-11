@@ -19,6 +19,7 @@ The project aims to develop practical tools and computational solutions while de
 
 - **Python:** Scientific calculations, mathematical tools, data analysis, and simulations.
 - **C++:** Numerical modeling, computational physics, and more demanding simulations.
+- **Julia**: In the future, I intend to incorporate Julia programming for tasks such as performing mathematical calculations.
 
 ## Project Structure
 
