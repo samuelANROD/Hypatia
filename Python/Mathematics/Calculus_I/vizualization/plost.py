@@ -17,7 +17,7 @@ def plot_linear_intercepts(x, y, x_intercept, y_intercept):
     )
     ax2.scatter(*x_intercept)
     ax2.scatter(*y_intercept)
-    ax2.set_title("P(0 ; y) and P(x ; 0)")
+    ax2.set_title("Linear - Important Points")
     ax2.set_xlabel("x")
     ax2.set_ylabel("f(x)")
     ax2.grid(True)
@@ -51,6 +51,29 @@ def plot_quadratic(a, b, c, x, y, roots, y_intercept, vertex):
 
     ax2.scatter(*y_intercept)
     ax2.scatter(*vertex_point)
+
+    plt.tight_layout()
+    plt.show()
+
+def plot_exponential(x, y, y_intercept, asymptote):
+    fig, (ax1, ax2) = plt.subplots(1, 2)
+
+    ax1.plot(x, y)
+    ax1.set_title("Exponential Function")
+    ax1.set_xlabel("x")
+    ax1.set_ylabel("f(x)")
+    ax1.grid(True)
+
+    ax2.plot(x, y)
+    ax2.set_title("Exponential - Important Points")
+    ax2.set_xlabel("x")
+    ax2.set_ylabel("f(x)")
+    ax2.grid(True)
+
+    ax2.scatter(*y_intercept)
+
+    if asymptote is not None:
+        ax2.axhline(y=asymptote)
 
     plt.tight_layout()
     plt.show()
